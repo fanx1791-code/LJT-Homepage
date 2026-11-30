@@ -23,11 +23,11 @@ repository               : "fanx1791-code/LJT-Homepage"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : # filename of avatar image in /images/, e.g. "profile.png"
   name             : "Junteng Liu"
   pronouns         : # example: "she/her"  
   bio              : "First-year PhD candidate at HKUST NLP Group"
-  location         : "Hong Kong"
+  location         : # location
   employer         : "Hong Kong University of Science and Technology"
   uri              : # URL
   email            : "jliugi@connect.ust.hk" 
