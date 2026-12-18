@@ -19,3 +19,5 @@ jobs:
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
+      - name: List generated pages
+        run: find _site -maxdepth 3 -type f | sort
