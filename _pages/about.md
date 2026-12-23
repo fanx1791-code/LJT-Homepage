@@ -16,6 +16,7 @@ Academic Background
   * HKUST NLP Group, advised by Professor Junxian He
 * **B.Eng.**, Shanghai Jiao Tong University, 2020 – 2024
   * Graduated in June 2024
+  * Advised by Professor Junxian He
   * Received the Zhiyuan Honor Scholarship
 
 Research Experience
